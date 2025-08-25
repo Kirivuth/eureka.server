@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: eureka.server
+  config:
+    import: optional:configserver:http://localhost:9999
+
+#server.port=50000
+#spring.application.name=eureka.server
+#spring.config.import=optional:configserver:http://localhost:9999
+
+#server.port=3333
+#eureka.instance.hostname=localhost
+#eureka.client.register-with-eureka=false
+#eureka.client.fetch-registry=false
+#eureka.client.service-url=http://${eureka.instance.hostname}:${server.port}/eureka/
+
+#eureka:
+#  instance:
+#    prefer-ip-address: true
+#  client:
+#    register-with-eureka: true
+#    fetch-registry: true
+#    service-url:
+#      defaultZone: http://localhost:50000/eureka/
+#info:
+#  app:
+#    name: Account Microservice
+#    description: Account Microservice Testing
+#    version: 1.0.0
+#management:
+#  info:
+#    env:
+#      enabled: true
